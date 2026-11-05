@@ -1101,6 +1101,33 @@
     "lastCommitDate": "2026-02-04T13:09:52.740Z"
   },
   {
+    "id": "web-iq",
+    "name": "Microsoft Web IQ Usage Tracking and MCP",
+    "architectureDiagram": "",
+    "categories": [
+      "Knowledge & Tools",
+      "Platform Capabilities"
+    ],
+    "services": [
+      "Microsoft Web IQ",
+      "Azure API Management",
+      "Azure AI Content Safety",
+      "Application Insights",
+      "Log Analytics"
+    ],
+    "shortDescription": "Track Microsoft Web IQ REST and MCP usage, block Browse, and moderate response text at the APIM gateway.",
+    "detailedDescription": "Route Microsoft Web IQ Web Search and MCP requests through Azure API Management. Clients supply an APIM subscription key for consumer attribution. In Entra mode, APIM acquires the Web IQ token with its system-assigned managed identity; API-key mode forwards the caller's Web IQ key. APIM blocks Browse and analyzes buffered response text with the four standard Content Safety categories using its system-assigned managed identity. Response headers expose moderation scores, and Application Insights metrics track usage, moderation outcomes, gateway errors, and latency.",
+    "authors": [],
+    "tags": [
+      "Web grounding",
+      "Usage tracking",
+      "Custom metrics",
+      "Model Context Protocol"
+    ],
+    "githubPath": "https://github.com/computedocean/AI-Gateway/tree/main/labs/web-iq",
+    "lastCommitDate": "2026-11-05T14:00:51.871Z"
+  },
+  {
     "id": "zero-to-production",
     "name": "Zero to Production",
     "architectureDiagram": "images/backend-pool-load-balancing.gif",
