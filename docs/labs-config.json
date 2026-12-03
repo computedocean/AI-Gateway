@@ -157,8 +157,8 @@
       "nourshaker-msft"
     ],
     "tags": [],
-    "githubPath": "https://github.com/Azure-Samples/AI-Gateway/tree/main/labs/ai-foundry-private-mcp",
-    "lastCommitDate": "2026-06-23T13:28:02.173Z"
+    "githubPath": "https://github.com/computedocean/AI-Gateway/tree/main/labs/ai-foundry-private-mcp",
+    "lastCommitDate": "2026-12-03T06:17:33.302Z"
   },
   {
     "id": "ai-foundry-sdk",
@@ -411,8 +411,8 @@
       "duongthaiha"
     ],
     "tags": [],
-    "githubPath": "https://github.com/Azure-Samples/AI-Gateway/tree/main/labs/foundry-e2e-private",
-    "lastCommitDate": "2026-06-23T13:28:02.177Z"
+    "githubPath": "https://github.com/computedocean/AI-Gateway/tree/main/labs/foundry-e2e-private",
+    "lastCommitDate": "2026-12-03T06:17:33.303Z"
   },
   {
     "id": "foundry-iq-agent-svc",
@@ -864,9 +864,9 @@
     "authors": [
       "HoussemDellai"
     ],
-    "githubPath": "https://github.com/Azure-Samples/AI-Gateway/tree/main/labs/private-connectivity",
+    "githubPath": "https://github.com/computedocean/AI-Gateway/tree/main/labs/private-connectivity",
     "tags": [],
-    "lastCommitDate": "2026-02-19T12:42:08.761Z"
+    "lastCommitDate": "2026-12-03T06:17:33.303Z"
   },
   {
     "id": "realtime-audio",
